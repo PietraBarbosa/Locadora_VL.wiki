@@ -3,12 +3,12 @@
 ![image](https://github.com/user-attachments/assets/0b7911d0-d5eb-493f-a6ff-9bf5dbdecc58)
 
 
-Nós do portal Everest temos como objetivo disponibilizar um software pra gestão. Nossa plataforma conta com uma interação entre Loja e Cliente, de forma prática e rápida.<br>
-Para o lado do cliente disponibilizamos uma forma fácil de checar sua situação e visualizar as cobranças. <br>
-Para a Loja, disponibilizamos múltiplas ferramentas para facilitar a cobrança das dívidas, desde: notificar os clientes, gerar relatórios, gerenciar as réguas de cobrança.
-
-Nosso público alvo são lojas que oferecem produtos com formas de pagamentos parcelados além do cartão de crédito.
-
+Nós do portal Everest temos como objetivo disponibilizar um software que facilite o controle interno e manutenção da loja parceira. <br>
+Nossa plataforma é um sistema focado principalmente na utilização dos funcionários da loja parceira, porém com uma nova atualização que oferece um painel ao cliente para que ele possa fazer a locação de forma independente.<br>
+Para o lado do cliente disponibilizamos um facilitador para que o processo de locação seja mais prático.<br>
+Para a loja parceira disponibilizamos um sistema completo para que possam organizar todo seu fluxo de locação e manter um rastreio. 
+<br><br>
+Nosso público alvo são locadoras de veículos.
 
 
 ***
