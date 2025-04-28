@@ -1,5 +1,5 @@
 ## Diagrama de Componentes
-![image](https://github.com/user-attachments/assets/8a079c6a-3cb6-442c-9eac-3569df4a6699)
+![diagrama de componentes](https://github.com/user-attachments/assets/6dc01427-69b8-451a-943c-2257d8ba03be)
 
 ## Diagrama de Implantação
-![image](https://github.com/user-attachments/assets/6fcfd549-96ef-4bff-b139-111655b71876)
+![diagrama de integracoes](https://github.com/user-attachments/assets/65459a76-7015-4412-8374-f33ad1a4eca6)
